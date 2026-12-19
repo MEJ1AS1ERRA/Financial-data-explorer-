@@ -3,6 +3,7 @@ App de consola en Python (CRUD) para análisis bursátil con datos de Yahoo Fina
  Ejecutar en Google Colab
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MEJIAS1ERRA/Financial-data-explorer/blob/main/financial_Data_explorer.ipynb)
+
 Instrucciones:
 1. Haz clic en el botón de arriba.
 2. Presiona Play en la celda.
