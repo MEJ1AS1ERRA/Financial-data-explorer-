@@ -1,10 +1,7 @@
 # Financial-data-explorer-
-App de consola en Python (CRUD) para análisis bursátil con datos de Yahoo Finance y almacenamiento JSON. Calcula volatilidad y Ratio de Sharpe, evalúa estrategia QARP (ROE y Earnings Yield), proyecta 3 escenarios de precio, grafica correlaciones en Plotly y compara retornos con el bono ^TNX.
- Ejecutar en Google Colab
-
+Personal project built from the beginning of my university career (to learn how financial data works in practice, not just in theory.I built this tool to explore, clean, and visualize real financial data using Python. Instead of only using Excel, I wanted to understand what happens behind the charts: how data is loaded, processed, and turned into insights.What it does:Loads and explores financial datasetsCleans and analyzes data with PandasCreates visualizations to understand trends and patternsRuns directly in Google Colab, no installation neededWhat I learned building it:
+Python, Pandas, data cleaning, data visualization, Git/GitHub, and how to document a project so other people can run it.
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MEJ1AS1ERRA/Financial-data-explorer-/blob/main/financial_Data_explorer.ipynb)
 
-Instrucciones:
-1. Haz clic en el botón de arriba.
-2. Presiona Play en la celda.
-3. Escribe `1` para analizar/registrar una acción o `2` para gestionar el portafolio y generar las gráficas de barras.
+How to run it:
+Click the "Open in Colab" button and run the notebook step by step.
