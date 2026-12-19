@@ -1,7 +1,6 @@
 # Financial Data Explorer
 
 > Personal project built from the beginning of my university career to learn how financial analysis works with real market data.
-What it does:
 
 A console-based CRUD system that connects to Yahoo Finance to analyze real stocks, build a portfolio, and apply investment logic — not just static datasets.
 
