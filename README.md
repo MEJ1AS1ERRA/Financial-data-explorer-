@@ -1,8 +1,8 @@
-# Financial-data-explorer-
-Personal project built from the beginning of my university career to learn how financial data works in practice, not just in theory.I built this tool to explore, clean, and visualize real financial data using Python. Instead of only using Excel, I wanted to understand what happens behind the charts: how data is loaded, processed, and turned into insights.What it does:Loads and explores financial datasetsCleans and analyzes data with PandasCreates visualizations to understand trends and patternsRuns directly in Google Colab, no installation neededWhat I learned building it:
-Python, Pandas, data cleaning, data visualization, Git/GitHub, and how to document a project so other people can run it.
+ Financial-data-explorer-
+A console-based CRUD system that connects to Yahoo Finance to analyze real stocks, build a portfolio, and apply investment logic — not just static datasets.What it does:CRUD portfolio: Create, read, search, and delete analyses, saved persistently in JSONReal market data: Downloads historical prices with yfinance for 60+ companies by name or ticker (e.g. apple → AAPL)Risk metrics: Calculates annualized volatility and Sharpe Ratio from daily returnsInvestment strategy: Applies a "Quality at a Reasonable Price" rule using ROE > 15% and Earnings Yield > 5%Return projection: Estimates pessimistic / base / optimistic prices using a Gordon-Shapiro model: Return = EY + g + DividendPortfolio analysis: Correlation heatmap, portfolio Sharpe average, and return comparison vs US Treasury Bond (^TNX)Visualization: Interactive charts with PlotlyTech stack:
+Python, Pandas, yfinance, Plotly, JSON
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MEJ1AS1ERRA/Financial-data-explorer-/blob/main/financial_Data_explorer.ipynb)
 
 How to run it:
-Click the "Open in Colab" button and run the notebook step by step.
+Click "Open in Colab" and run the notebook. Choose option 1 to analyze an asset, option 2 to manage your portfolio.
