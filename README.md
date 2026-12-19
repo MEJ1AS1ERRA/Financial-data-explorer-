@@ -8,7 +8,6 @@ A console-based CRUD system that connects to Yahoo Finance to analyze real stock
 ## What it does:
 
 - **CRUD portfolio:** Create, read, search, and delete analyses, saved persistently in JSON
-Portfolio analysis: Correlation heatmap
 
 - **Real market data:** Downloads historical prices with `yfinance` for 60+ companies by name or ticker (e.g. apple → AAPL)
 
