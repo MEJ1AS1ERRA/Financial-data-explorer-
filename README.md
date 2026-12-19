@@ -1,4 +1,5 @@
- Financial-data-explorer-
+Financial-data-explorer
+
 A console-based CRUD system that connects to Yahoo Finance to analyze real stocks, build a portfolio, and apply investment logic — not just static datasets.
 
 What it does:
