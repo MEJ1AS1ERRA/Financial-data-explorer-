@@ -4,7 +4,6 @@
 
 A console-based CRUD system that connects to Yahoo Finance to analyze real stocks, build a portfolio, and apply investment logic — not just static datasets.
 
-## What it does:
 
 - **CRUD portfolio:** Create, read, search, and delete analyses, saved persistently in JSON
 
